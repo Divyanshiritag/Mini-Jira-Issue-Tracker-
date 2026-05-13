@@ -77,6 +77,10 @@ Task data is persisted using LocalStorage so that refreshing the page does not l
 ```bash
 npm install
 npm run dev
+npm install @dnd-kit/sortable
+npm install @dnd-kit/core
+npm install @dnd-kit/utilities
+npm install lucide-react
 ```
 
 ---
